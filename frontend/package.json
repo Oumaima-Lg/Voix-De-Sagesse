@@ -23,7 +23,7 @@
     "@splinetool/runtime": "^1.10.10",
     "@tabler/icons-react": "^3.34.0",
     "@tailwindcss/vite": "^4.0.15",
-    "axios": "^1.9.0",
+    "axios": "^1.22.0",
     "embla-carousel": "^8.6.0",
     "embla-carousel-react": "^8.6.0",
     "framer-motion": "^12.6.2",
